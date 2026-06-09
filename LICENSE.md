@@ -1,4 +1,4 @@
-
+Experience anime card clash like never before with anime card clash Script secret, the #1 Script. Includes one-hit kill and anti-ban for unbeatable
 
 
 
